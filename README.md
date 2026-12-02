@@ -37,16 +37,6 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 
 #### 🔷 open source contributions
 
-<div align="center">
-
-<img src="https://img.shields.io/github/issues-search?query=author%3AEthan4582%20is%3Apr%20is%3Amerged%20-user%3AEthan4582&label=PRs%20merged&color=8957e5&style=for-the-badge&logo=github" />
-&nbsp;
-<img src="https://img.shields.io/github/issues-search?query=author%3AEthan4582%20is%3Apr%20is%3Aopen%20-user%3AEthan4582&label=PRs%20open&color=1f6feb&style=for-the-badge&logo=github" />
-&nbsp;
-<img src="https://img.shields.io/github/issues-search?query=author%3AEthan4582%20is%3Aissue%20-user%3AEthan4582&label=issues%20filed&color=238636&style=for-the-badge&logo=github" />
-
-</div>
-
 <!-- CONTRIB:START -->
 <!-- Auto-generated. Edits here will be overwritten. -->
 <div align="center">
