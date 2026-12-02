@@ -12,9 +12,27 @@ TRACKED_REPOS = [
     "sugarlabs/musicblocks",
     "Ethan4582/gnuradio",
     "Ethan4582/mem0",
-    "sugarlabs/musicblocks"
+    "sugarlabs/musicblocks",
      "gnuradio/gnuradio",
      "mem0ai/mem0",
+]
+import hashlib
+import json
+import os
+import re
+import subprocess
+import urllib.request
+
+# ============================================================
+# ADD OR REMOVE REPOS HERE (format: "owner/repo", one per line)
+# Don't forget the comma at the end of every line.
+# ============================================================
+TRACKED_REPOS = [
+    "sugarlabs/musicblocks",
+    "Ethan4582/gnuradio",
+    "Ethan4582/mem0",
+    "gnuradio/gnuradio",
+    "mem0ai/mem0",
 ]
 # ============================================================
 
@@ -28,16 +46,34 @@ START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 CACHE_VERSION = "v3"  # bump this to regenerate all summaries
 MAX_WORDS = 12
 
+REPO_PATTERN = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def validated_repos():
+    """Drop duplicates and stop with a clear message on malformed entries."""
+    seen, repos = set(), []
+    for repo in TRACKED_REPOS:
+        if not REPO_PATTERN.match(repo):
+            raise SystemExit(f"Invalid repo in TRACKED_REPOS: {repo!r} (expected owner/repo)")
+        if repo not in seen:
+            seen.add(repo)
+            repos.append(repo)
+    return repos
+
 
 def search(kind, extra):
-    if not TRACKED_REPOS:
+    repos = validated_repos()
+    if not repos:
         return []
     repo_flags = []
-    for repo in TRACKED_REPOS:
+    for repo in repos:
         repo_flags += ["--repo", repo]
     cmd = ["gh", "search", kind, "--author", USER, "--limit", "100",
            "--json", "number,title,url,repository,body"] + repo_flags + extra
-    items = json.loads(subprocess.check_output(cmd, text=True))
+    try:
+        items = json.loads(subprocess.check_output(cmd, text=True))
+    except subprocess.CalledProcessError as e:
+        raise SystemExit(f"gh search {kind} failed. Check TRACKED_REPOS for typos. ({e})")
     # Issue searches should exclude PR URLs
     if kind == "issues":
         items = [i for i in items if "/pull/" not in i["url"]]
