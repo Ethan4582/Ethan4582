@@ -12,8 +12,9 @@ TRACKED_REPOS = [
     "sugarlabs/musicblocks",
     "Ethan4582/gnuradio",
     "Ethan4582/mem0",
-    # "gnuradio/gnuradio",
-    # "mem0ai/mem0",
+    "sugarlabs/musicblocks"
+     "gnuradio/gnuradio",
+     "mem0ai/mem0",
 ]
 # ============================================================
 
