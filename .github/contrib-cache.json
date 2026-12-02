@@ -4,8 +4,8 @@
     "summary": "Updated the Glitch Tech Fest branding and 2026 event details, including the countdown, game lineup, prizes, registration forms, and schedule information."
   },
   "https://github.com/gnuradio/gnuradio/pull/8293": {
-    "hash": "d512f756e5e9295fbcb22af99c14eae9",
-    "summary": "Adds optional zero-padding support for shorter FFT vector inputs across C++, Python, and GRC while preserving existing behavior and ABI compatibility, with comprehensive validation and tests."
+    "hash": "4d4e141cd028e59e42e9c0daec1556a6",
+    "summary": "Adds optional FFT input sizing with zero-padding, preserving compatibility and exposing configuration\u2026"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
     "hash": "f240a0bf8573d81ddcb0d8d72dc1a8cf",

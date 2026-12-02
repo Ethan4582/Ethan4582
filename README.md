@@ -36,16 +36,17 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 <!-- Auto-generated. Edits here will be overwritten. -->
 <div align="center">
 
-<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-2-1f6feb?style=for-the-badge&logo=github" /></a>
+<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-3-1f6feb?style=for-the-badge&logo=github" /></a>
 
 </div>
 
 <a id="pr-open"></a>
 <details open>
-<summary><b>PR Open (2)</b></summary>
+<summary><b>PR Open (3)</b></summary>
 
 | # | Repo | Description |
 | --- | --- | --- |
+| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Adds optional FFT input sizing with zero-padding, preserving compatibility and exposing configuration… |
 | [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Scoped widget clamp listener names by block ID, preventing nested clamps from… |
 | [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Maps imported MIDI programs to Music Blocks voices, preserving fallbacks and percussion… |
 
