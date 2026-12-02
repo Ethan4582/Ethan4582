@@ -5,6 +5,18 @@ import re
 import subprocess
 import urllib.request
 
+# ============================================================
+# ADD OR REMOVE REPOS HERE (format: "owner/repo", one per line)
+# ============================================================
+TRACKED_REPOS = [
+    "sugarlabs/musicblocks",
+    "Ethan4582/gnuradio",
+    "Ethan4582/mem0",
+    # "gnuradio/gnuradio",
+    # "mem0ai/mem0",
+]
+# ============================================================
+
 USER = os.environ["USER_NAME"]
 OPENAI_KEY = os.environ.get("OPENAI_API_KEY", "")
 MODEL = "gpt-5.6-luna"
@@ -12,37 +24,43 @@ README = "README.md"
 CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
+CACHE_VERSION = "v3"  # bump this to regenerate all summaries
+MAX_WORDS = 12
+
 
 def search(kind, extra):
+    if not TRACKED_REPOS:
+        return []
+    repo_flags = []
+    for repo in TRACKED_REPOS:
+        repo_flags += ["--repo", repo]
     cmd = ["gh", "search", kind, "--author", USER, "--limit", "100",
-           "--json", "number,title,url,repository,body"] + extra
+           "--json", "number,title,url,repository,body"] + repo_flags + extra
     items = json.loads(subprocess.check_output(cmd, text=True))
-    results = []
-    for i in items:
-        # Skip your own repos
-        if i["repository"]["nameWithOwner"].split("/")[0] == USER:
-            continue
-        # PR searches return PRs only. Issue searches should exclude PR URLs.
-        if kind == "issues" and "/pull/" in i["url"]:
-            continue
-        results.append(i)
-    return results
+    # Issue searches should exclude PR URLs
+    if kind == "issues":
+        items = [i for i in items if "/pull/" not in i["url"]]
+    return items
 
 
 def clean_body(body):
-    body = re.sub(r"<!--.*?-->", "", body or "", flags=re.S)  # HTML comments
-    body = re.sub(r"```.*?```", "", body, flags=re.S)           # code blocks
-    body = re.sub(r"[#*_`>\-\[\]()]", " ", body)                 # markdown noise
-    body = re.sub(r"\s+", " ", body).strip()
-    return body
+    body = re.sub(r"<!--.*?-->", "", body or "", flags=re.S)
+    body = re.sub(r"```.*?```", "", body, flags=re.S)
+    body = re.sub(r"[#*_`>\-\[\]()]", " ", body)
+    return re.sub(r"\s+", " ", body).strip()
+
+
+def shorten(text, n=MAX_WORDS):
+    words = text.split()
+    return " ".join(words[:n]) + ("…" if len(words) > n else "")
 
 
 def fallback_summary(title, body):
     text = clean_body(body)
     if not text:
-        return title
+        return shorten(title)
     sentence = re.split(r"(?<=[.!?])\s", text)[0]
-    return sentence[:160].rstrip() + ("…" if len(sentence) > 160 else "")
+    return shorten(sentence)
 
 
 def llm_summary(title, body):
@@ -50,11 +68,11 @@ def llm_summary(title, body):
     payload = {
         "model": MODEL,
         "reasoning_effort": "none",
-        "max_completion_tokens": 100,
+        "max_completion_tokens": 60,
         "messages": [
             {
                 "role": "system",
-                "content": "Summarize the PR contribution in one concise, factual sentence.",
+                "content": f"Summarize the PR contribution in one concise, factual sentence of at most {MAX_WORDS} words.",
             },
             {"role": "user", "content": user_content},
         ],
@@ -69,7 +87,8 @@ def llm_summary(title, body):
         },
     )
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)["choices"][0]["message"]["content"].strip()
+        text = json.load(r)["choices"][0]["message"]["content"]
+    return shorten(text.strip().strip('"'))
 
 
 def load_cache():
@@ -81,8 +100,9 @@ def load_cache():
 
 
 def summarize(item, cache):
-    """Reuse cached summary unless the PR body changed. Falls back if the LLM fails."""
-    digest = hashlib.md5((item["title"] + (item["body"] or "")).encode()).hexdigest()
+    digest = hashlib.md5(
+        (CACHE_VERSION + item["title"] + (item["body"] or "")).encode()
+    ).hexdigest()
     cached = cache.get(item["url"])
     if cached and cached["hash"] == digest:
         return cached["summary"]
@@ -103,7 +123,7 @@ def esc(text):
     return text.replace("|", "\\|").replace("\n", " ")
 
 
-def render(title, items, is_open, cache):
+def render(anchor, title, items, is_open, cache):
     rows = "\n".join(
         f"| [#{i['number']}]({i['url']}) | {i['repository']['nameWithOwner']} "
         f"| {esc(summarize(i, cache))} |"
@@ -111,27 +131,42 @@ def render(title, items, is_open, cache):
     )
     attr = " open" if is_open else ""
     return (
+        f'<a id="{anchor}"></a>\n'
         f"<details{attr}>\n"
         f"<summary><b>{title} ({len(items)})</b></summary>\n\n"
-        f"| # | Repo | Summary |\n| --- | --- | --- |\n{rows}\n\n"
+        f"| # | Repo | Description |\n| --- | --- | --- |\n{rows}\n\n"
         f"</details>"
+    )
+
+
+def badge(anchor, label, count, color):
+    label_enc = label.replace(" ", "%20")
+    return (
+        f'<a href="#{anchor}"><img src="https://img.shields.io/badge/'
+        f'{label_enc}-{count}-{color}?style=for-the-badge&logo=github" /></a>'
     )
 
 
 cache = load_cache()
 
-# Order: merged first (default open), then open PRs, then issues
+# Order: merged first (opens by default), then open PRs, then issues
 sections = [
-    ("PR Merged", search("prs", ["--merged"])),
-    ("PR Open", search("prs", ["--state", "open"])),
-    ("Issues Filed", search("issues", [])),
+    ("pr-merged", "PRs Merged", "PR Merged", search("prs", ["--merged"]), "8957e5"),
+    ("pr-open", "PRs Open", "PR Open", search("prs", ["--state", "open"]), "1f6feb"),
+    ("issues-filed", "Issues Filed", "Issues Filed", search("issues", []), "238636"),
 ]
-visible = [(title, items) for title, items in sections if items]
+visible = [s for s in sections if s[3]]
 
 if visible:
-    body = "\n\n".join(
-        render(t, items, idx == 0, cache) for idx, (t, items) in enumerate(visible)
+    badges = "\n&nbsp;\n".join(
+        badge(anchor, label, len(items), color)
+        for anchor, label, _, items, color in visible
     )
+    panels = "\n\n".join(
+        render(anchor, title, items, idx == 0, cache)
+        for idx, (anchor, _, title, items, _) in enumerate(visible)
+    )
+    body = f'<div align="center">\n\n{badges}\n\n</div>\n\n{panels}'
 else:
     body = "_No external contributions yet._"
 
