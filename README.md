@@ -29,11 +29,6 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 | [dev-rooms](https://github.com/Ethan4582/dev-rooms) | Dev Tool | Shared developer workspace with real-time collaboration and video conferencing |
 | [LinkedIn Extractor](https://github.com/Ethan4582/linkedin-extractor) | Browser Extension | Search unlimited LinkedIn profiles without Premium |
 | [Job-Automations](https://github.com/Ethan4582/job-automations) | Browser Extension · AI Automation | Automates job applications across Naukri, Wellfound, and Workday |
-| [t7.chat](https://github.com/Ethan4582/t7.chat) | AI Observability | Inference logging and observability for AI chat applications |
-| [NoteSprint](https://github.com/Ethan4582/NotesSprint) | Learning Platform | Notes, flashcards, study sessions, and system design prep in one workspace |
-| [FocusTube](https://github.com/Ethan4582/FocusTube) | Productivity Extension | Chrome extension that blocks distractions on YouTube and X |
-| [Cluster](https://github.com/Ethan4582/Cluster) | Project Management | Kanban-based productivity platform with activity tracking and team workflows |
-| [Multi-Threaded Proxy Server](https://github.com/Ethan4582/Multi-Threaded-Proxy-Server) | Systems Project | HTTP proxy with LRU caching and multithreaded request handling |
 
 #### 🔷 open source contributions
 
