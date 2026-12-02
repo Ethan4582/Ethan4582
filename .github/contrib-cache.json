@@ -1,0 +1,22 @@
+{
+  "https://github.com/WArrIOR25i/Esports-registeration/pull/1": {
+    "hash": "2ecacd83f4f6fd7f24c59a3dcaefbf82",
+    "summary": "Updated the Glitch Tech Fest branding and 2026 event details, including the countdown, game lineup, prizes, registration forms, and schedule information."
+  },
+  "https://github.com/gnuradio/gnuradio/pull/8293": {
+    "hash": "d512f756e5e9295fbcb22af99c14eae9",
+    "summary": "Adds optional zero-padding support for shorter FFT vector inputs across C++, Python, and GRC while preserving existing behavior and ABI compatibility, with comprehensive validation and tests."
+  },
+  "https://github.com/sugarlabs/musicblocks/pull/10686": {
+    "hash": "8ef721bdaee17d6272ee4abf71611511",
+    "summary": "Updated all 19 widget clamp listener names to include their block IDs, preventing nested clamps from overwriting callbacks, and added updated assertions plus a nested Tempo regression test."
+  },
+  "https://github.com/sugarlabs/musicblocks/pull/10352": {
+    "hash": "27b75710f47a81a797942a43c11b4a7a",
+    "summary": "Updated MIDI import to map General MIDI program numbers to the correct Music Blocks voices, with focused tests and legacy name-based fallback preserved."
+  },
+  "https://github.com/zzzzshawn/matrix/pull/9": {
+    "hash": "7f3b86fb7e666449fd9eef8b597de7cf",
+    "summary": "Added a lightweight, retro-inspired Pong loader featuring smoothly animated paddles and a bouncing ball."
+  }
+}
