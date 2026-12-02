@@ -8,12 +8,12 @@
     "summary": "Adds optional zero-padding support for shorter FFT vector inputs across C++, Python, and GRC while preserving existing behavior and ABI compatibility, with comprehensive validation and tests."
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
-    "hash": "8ef721bdaee17d6272ee4abf71611511",
-    "summary": "Updated all 19 widget clamp listener names to include their block IDs, preventing nested clamps from overwriting callbacks, and added updated assertions plus a nested Tempo regression test."
+    "hash": "f240a0bf8573d81ddcb0d8d72dc1a8cf",
+    "summary": "Scoped widget clamp listener names by block ID, preventing nested clamps from\u2026"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10352": {
-    "hash": "27b75710f47a81a797942a43c11b4a7a",
-    "summary": "Updated MIDI import to map General MIDI program numbers to the correct Music Blocks voices, with focused tests and legacy name-based fallback preserved."
+    "hash": "4ea372dd96944da10196857941678a17",
+    "summary": "Maps imported MIDI programs to Music Blocks voices, preserving fallbacks and percussion\u2026"
   },
   "https://github.com/zzzzshawn/matrix/pull/9": {
     "hash": "7f3b86fb7e666449fd9eef8b597de7cf",

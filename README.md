@@ -49,24 +49,20 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 
 <!-- CONTRIB:START -->
 <!-- Auto-generated. Edits here will be overwritten. -->
+<div align="center">
+
+<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-2-1f6feb?style=for-the-badge&logo=github" /></a>
+
+</div>
+
+<a id="pr-open"></a>
 <details open>
-<summary><b>PR Merged (1)</b></summary>
+<summary><b>PR Open (2)</b></summary>
 
-| # | Repo | Summary |
+| # | Repo | Description |
 | --- | --- | --- |
-| [#1](https://github.com/WArrIOR25i/Esports-registeration/pull/1) | WArrIOR25i/Esports-registeration | Updated the Glitch Tech Fest branding and 2026 event details, including the countdown, game lineup, prizes, registration forms, and schedule information. |
-
-</details>
-
-<details>
-<summary><b>PR Open (4)</b></summary>
-
-| # | Repo | Summary |
-| --- | --- | --- |
-| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Adds optional zero-padding support for shorter FFT vector inputs across C++, Python, and GRC while preserving existing behavior and ABI compatibility, with comprehensive validation and tests. |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Updated all 19 widget clamp listener names to include their block IDs, preventing nested clamps from overwriting callbacks, and added updated assertions plus a nested Tempo regression test. |
-| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Updated MIDI import to map General MIDI program numbers to the correct Music Blocks voices, with focused tests and legacy name-based fallback preserved. |
-| [#9](https://github.com/zzzzshawn/matrix/pull/9) | zzzzshawn/matrix | Added a lightweight, retro-inspired Pong loader featuring smoothly animated paddles and a bouncing ball. |
+| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Scoped widget clamp listener names by block ID, preventing nested clamps from… |
+| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Maps imported MIDI programs to Music Blocks voices, preserving fallbacks and percussion… |
 
 </details>
 <!-- CONTRIB:END -->
