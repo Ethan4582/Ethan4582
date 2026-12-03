@@ -26,4 +26,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md .github/contrib-cache.json
+          [ -e PR_OPEN.md ] && git add PR_OPEN.md || git rm --ignore-unmatch PR_OPEN.md
           git diff --cached --quiet || (git commit -m "chore: refresh contributions" && git push)

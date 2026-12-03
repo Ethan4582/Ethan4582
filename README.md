@@ -32,21 +32,18 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 
 <!-- CONTRIB:START -->
 <!-- Auto-generated. Edits here will be overwritten. -->
+<a id="pr-contrib"></a>
 <div align="center">
 
-<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-3-1f6feb?style=for-the-badge&logo=github" /></a>
+<a href="#pr-contrib"><img src="https://img.shields.io/badge/PRs%20Open-3-1f6feb?style=for-the-badge&logo=github" /></a>
 
 </div>
 
-<a id="pr-open"></a>
-<details open>
-<summary><b>PR Open (3)</b></summary>
-
 | # | Repo | Description |
 | --- | --- | --- |
-| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Adds optional FFT input sizing with zero-padding, preserving compatibility and exposing configuration… |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Scoped widget clamp listener names with block IDs, preventing nested clamps from… |
-| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Maps imported MIDI programs to Music Blocks voices, preserving fallbacks and percussion… |
+| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Add zero-padding for short input vectors |
+| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Preserve nested widget collection state |
+| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Map imported programs to voices |
 
-</details>
+<p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->
