@@ -41,9 +41,9 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 
 | # | Repo | Description |
 | --- | --- | --- |
-| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Add zero-padding for short input vectors |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Preserve nested widget collection state |
-| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Map imported programs to voices |
+| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Add zero-padding support for short FFT input vectors |
+| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Preserve nested widget collection state for improved functionality |
+| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | musicblocks | Map imported MIDI programs to correct Music Blocks instruments |
 
 <p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->
