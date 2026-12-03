@@ -26,9 +26,7 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 | [Snip](https://github.com/Ethan4582/snip) | Web | Production-ready URL shortener with edge redirects and analytics |
 | [Blitzr](https://github.com/Ethan4582/Blitzr) | Gaming | High-performance chess platform with matchmaking, ratings, and live gameplay |
 | [T7Blocks](https://github.com/Ethan4582/T7blocks) | UI Library | Premium UI components inspired by the web's best products |
-| [dev-rooms](https://github.com/Ethan4582/dev-rooms) | Dev Tool | Shared developer workspace with real-time collaboration and video conferencing |
 | [LinkedIn Extractor](https://github.com/Ethan4582/linkedin-extractor) | Browser Extension | Search unlimited LinkedIn profiles without Premium |
-| [Job-Automations](https://github.com/Ethan4582/job-automations) | Browser Extension · AI Automation | Automates job applications across Naukri, Wellfound, and Workday |
 
 #### 🔷 open source contributions
 
