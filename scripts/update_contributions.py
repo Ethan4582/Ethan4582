@@ -23,9 +23,9 @@ PR_OPEN_DOC = "PR_OPEN.md"
 CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
-CACHE_VERSION = "v5"  # bump this to regenerate all summaries
+CACHE_VERSION = "v6"  # bump this to regenerate all summaries
 MAX_ITEMS = 10
-MAX_CHARS = 55
+MAX_CHARS = 75
 
 CONVENTIONAL_PREFIX = re.compile(
     r"^(?:feat|fix|chore|docs|style|refactor|perf|test|build|ci)(?:\([^)]*\))?:\s*",
@@ -92,13 +92,14 @@ def llm_summary(title, body):
     user_content = f"Title: {title}\n\nDetails:\n{clean_text(body)[:1500]}"
     payload = {
         "model": MODEL,
-        "max_tokens": 40,
+        "max_tokens": 55,
         "messages": [
             {
                 "role": "system",
                 "content": (
-                    f"Summarize the PR in one complete, factual phrase of at most {MAX_CHARS - 3} "
-                    "characters. Never end with ellipsis, never wrap in quotes, and omit trailing periods."
+                    f"Summarize the PR in one complete, factual phrase of 7 to 9 words "
+                    f"(at most {MAX_CHARS - 3} characters). Never end with ellipsis, "
+                    "never wrap in quotes, and omit trailing periods."
                 ),
             },
             {"role": "user", "content": user_content},
@@ -168,7 +169,7 @@ def search_url(filter_expr):
 def render_table(items, filter_expr, cache):
     shown = items[:MAX_ITEMS]
     rows = "\n".join(
-        f"| [#{i['number']}]({i['url']}) | {i['repository']['nameWithOwner']} "
+        f"| [#{i['number']}]({i['url']}) | {i['repository'].get('name') or i['repository']['nameWithOwner'].split('/')[-1]} "
         f"| {esc(summarize(i, cache))} |"
         for i in shown
     )
