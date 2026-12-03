@@ -47,7 +47,7 @@ TypeScript · Next.js · Node.js · JavaScript · React · Bun · Express · Mon
 | # | Repo | Description |
 | --- | --- | --- |
 | [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio/gnuradio | Adds optional FFT input sizing with zero-padding, preserving compatibility and exposing configuration… |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Scoped widget clamp listener names by block ID, preventing nested clamps from… |
+| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | sugarlabs/musicblocks | Scoped widget clamp listener names with block IDs, preventing nested clamps from… |
 | [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | sugarlabs/musicblocks | Maps imported MIDI programs to Music Blocks voices, preserving fallbacks and percussion… |
 
 </details>

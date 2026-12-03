@@ -8,8 +8,8 @@
     "summary": "Adds optional FFT input sizing with zero-padding, preserving compatibility and exposing configuration\u2026"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
-    "hash": "f240a0bf8573d81ddcb0d8d72dc1a8cf",
-    "summary": "Scoped widget clamp listener names by block ID, preventing nested clamps from\u2026"
+    "hash": "c28d8e4d022973486059da7b3c8defa3",
+    "summary": "Scoped widget clamp listener names with block IDs, preventing nested clamps from\u2026"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10352": {
     "hash": "4ea372dd96944da10196857941678a17",
