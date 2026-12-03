@@ -4,16 +4,16 @@
     "summary": "Updated the Glitch Tech Fest branding and 2026 event details, including the countdown, game lineup, prizes, registration forms, and schedule information."
   },
   "https://github.com/gnuradio/gnuradio/pull/8293": {
-    "hash": "7b68b6bfc89422f9989bd176b68098db",
-    "summary": "Add zero-padding support for short FFT input vectors"
+    "hash": "5dc5f4f5a3625cc268435f77f737aeac",
+    "summary": "Add zero-padding option for short input vectors in FFT blocks"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
-    "hash": "e6f9712cc4228e48376a59a731c1d1b5",
-    "summary": "Preserve nested widget collection state for improved functionality"
+    "hash": "ac0cfde866e4de0f48c95523538d9d62",
+    "summary": "Preserve nested widget collection state and improve listener handling in Tempo"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10352": {
-    "hash": "ef78c67cfd3e6bf0f654f4938558a721",
-    "summary": "Map imported MIDI programs to correct Music Blocks instruments"
+    "hash": "d139fd6812ce9f1d91473a99c6a224cf",
+    "summary": "Fix MIDI import to correctly map programs to Music Blocks instruments"
   },
   "https://github.com/zzzzshawn/matrix/pull/9": {
     "hash": "7f3b86fb7e666449fd9eef8b597de7cf",
