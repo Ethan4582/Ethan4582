@@ -44,9 +44,9 @@
 
 | # | Repo | Description |
 | --- | --- | --- |
-| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Added zero-padding option for FFT vector blocks to handle shorter input vectors effectively |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Fix nested widget collection state to prevent overwriting of BPM entries in Tempo |
-| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | musicblocks | MIDI import now correctly maps General MIDI instruments to Music Blocks voices and fixes |
+| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Added zero-padding option for short input vectors in FFT vector blocks |
+| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Fix overlapping completion listeners and preserve state in nested widget collections |
+| [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | musicblocks | MIDI import now maps programs to correct voices, fixing several instrument inaccuracies |
 
 <p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->
