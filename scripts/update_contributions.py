@@ -23,9 +23,9 @@ PR_OPEN_DOC = "PR_OPEN.md"
 CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
-CACHE_VERSION = "v8"  # bump this to regenerate all summaries
+CACHE_VERSION = "v9"  # bump this to regenerate all summaries
 MAX_ITEMS = 10
-MAX_CHARS = 110
+MAX_CHARS = 92
 
 CONVENTIONAL_PREFIX = re.compile(
     r"^(?:feat|fix|chore|docs|style|refactor|perf|test|build|ci)(?:\([^)]*\))?:\s*",
@@ -92,12 +92,12 @@ def llm_summary(title, body):
     user_content = f"Title: {title}\n\nDetails:\n{clean_text(body)[:1500]}"
     payload = {
         "model": MODEL,
-        "max_tokens": 75,
+        "max_tokens": 65,
         "messages": [
             {
                 "role": "system",
                 "content": (
-                    f"Summarize the PR in one complete, factual phrase of 12 to 15 words "
+                    f"Summarize the PR in one complete, factual phrase of 12 to 13 words "
                     f"(at most {MAX_CHARS - 3} characters). Never end with ellipsis, "
                     "never wrap in quotes, and omit trailing periods."
                 ),
