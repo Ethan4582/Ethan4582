@@ -23,9 +23,9 @@ PR_OPEN_DOC = "PR_OPEN.md"
 CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
-CACHE_VERSION = "v9"  # bump this to regenerate all summaries
+CACHE_VERSION = "v10"  # bump this to regenerate all summaries
 MAX_ITEMS = 10
-MAX_CHARS = 92
+MAX_CHARS = 95
 
 CONVENTIONAL_PREFIX = re.compile(
     r"^(?:feat|fix|chore|docs|style|refactor|perf|test|build|ci)(?:\([^)]*\))?:\s*",
@@ -97,8 +97,8 @@ def llm_summary(title, body):
             {
                 "role": "system",
                 "content": (
-                    f"Summarize the PR in one complete, factual phrase of 12 to 13 words "
-                    f"(at most {MAX_CHARS - 3} characters). Never end with ellipsis, "
+                    "Summarize the PR in one complete, factual phrase of 12 to 13 words "
+                    "(at most 85 characters). Never end with ellipsis, "
                     "never wrap in quotes, and omit trailing periods."
                 ),
             },
