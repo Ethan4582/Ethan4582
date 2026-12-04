@@ -15,15 +15,20 @@
 
 #### 🔷 my goto stack
 
-Claude · Codex · Go · Rust
+- Claude Code • Codex • Go • Rust
 
 #### 🔷 current work
 
 - **[RepoSense](https://github.com/Ethan4582/RepoSense)**: Point it at a GitHub project and it writes clear docs. It's like a chatbot, but every answer cites the exact files it came from.
+
 - **[Mediq](https://github.com/Ethan4582/mediq)**: Doctors save hours of reading. Upload reports and handwritten notes, and get a summary that flags anything unclear for the doctor to confirm. Nothing is guessed.
+
 - **[Snip](https://github.com/Ethan4582/snip)**: A link shortener with custom names, expiry dates, and clicks by country and device.
+
 - **[Blitzr](https://github.com/Ethan4582/Blitzr)**: Play chess in real time by sharing a link. Ratings rise and fall, and you can watch others live.
+
 - **[T7Blocks](https://github.com/Ethan4582/T7blocks)**: Eye-catching website sections with smooth scroll animations, added with one command.
+
 - **[LinkedIn Extractor](https://github.com/Ethan4582/linkedin-extractor)**: Never pay for LinkedIn Premium. Browse profiles, scrape info, and send connection requests from one extension.
 
 #### 🔷 open source contributions
