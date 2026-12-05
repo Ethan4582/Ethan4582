@@ -8,8 +8,8 @@
     "summary": "Added zero-padding option for short input vectors in FFT vector blocks"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
-    "hash": "8fc22568c8705a0bcaf8d6ff3610e7c4",
-    "summary": "Fix overlapping completion listeners and preserve state in nested widget collections"
+    "hash": "0d9e3828258b20085ae561a8f5b77d95",
+    "summary": "Fix nested widget state management to preserve completion listeners and collection data"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10352": {
     "hash": "bc771b966477f236aa2dfc70c64c3f2c",
