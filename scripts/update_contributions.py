@@ -24,7 +24,7 @@ CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
 CACHE_VERSION = "v10"  # bump this to regenerate all summaries
-MAX_ITEMS = 10
+MAX_ITEMS = 5
 MAX_CHARS = 95
 
 CONVENTIONAL_PREFIX = re.compile(
@@ -184,55 +184,26 @@ def render_table(items, filter_expr, cache):
 
 
 def build_readme_block(merged, opened, cache):
-    open_doc_url = f"https://github.com/{USER}/{USER}/blob/main/{PR_OPEN_DOC}"
-
-    if merged and opened:
-        tabs = "\n&nbsp;\n".join([
-            badge("#pr-contrib", "PRs Merged", len(merged), "8957e5"),
-            badge(open_doc_url, "PRs Open", len(opened), "30363d"),
-        ])
-        body = (
-            f'<a id="pr-contrib"></a>\n'
-            f'<div align="center">\n\n{tabs}\n\n</div>\n\n'
+    sections = []
+    if merged:
+        sections.append(
+            f'<a id="pr-merged"></a>\n'
+            f'<div align="center">\n\n{badge("#pr-merged", "PRs Merged", len(merged), "8957e5")}\n\n</div>\n\n'
             f'{render_table(merged, "is%3Amerged", cache)}'
         )
-    elif merged:
-        tabs = badge("#pr-contrib", "PRs Merged", len(merged), "8957e5")
-        body = (
-            f'<a id="pr-contrib"></a>\n'
-            f'<div align="center">\n\n{tabs}\n\n</div>\n\n'
-            f'{render_table(merged, "is%3Amerged", cache)}'
-        )
-    elif opened:
-        tabs = badge("#pr-contrib", "PRs Open", len(opened), "1f6feb")
-        body = (
-            f'<a id="pr-contrib"></a>\n'
-            f'<div align="center">\n\n{tabs}\n\n</div>\n\n'
+    if opened:
+        sections.append(
+            f'<a id="pr-open"></a>\n'
+            f'<div align="center">\n\n{badge("#pr-open", "PRs Open", len(opened), "1f6feb")}\n\n</div>\n\n'
             f'{render_table(opened, "is%3Aopen", cache)}'
         )
-    else:
-        body = "_No external contributions yet._"
 
+    body = "\n\n".join(sections) if sections else "_No external contributions yet._"
     return f"{START}\n<!-- Auto-generated. Edits here will be overwritten. -->\n{body}\n{END}"
 
 
-def sync_open_doc(merged, opened, cache):
-    if merged and opened:
-        profile_url = f"https://github.com/{USER}#pr-contrib"
-        tabs = "\n&nbsp;\n".join([
-            badge(profile_url, "PRs Merged", len(merged), "30363d"),
-            badge("#pr-open", "PRs Open", len(opened), "1f6feb"),
-        ])
-        content = (
-            f"#### 🔷 open source contributions\n\n"
-            f"<!-- Auto-generated. Edits here will be overwritten. -->\n"
-            f'<a id="pr-open"></a>\n'
-            f'<div align="center">\n\n{tabs}\n\n</div>\n\n'
-            f'{render_table(opened, "is%3Aopen", cache)}\n'
-        )
-        with open(PR_OPEN_DOC, "w", encoding="utf-8") as f:
-            f.write(content)
-    elif os.path.exists(PR_OPEN_DOC):
+def sync_open_doc(_merged, _opened, _cache):
+    if os.path.exists(PR_OPEN_DOC):
         os.remove(PR_OPEN_DOC)
 
 
