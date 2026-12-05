@@ -40,7 +40,7 @@
 
 <a href="#pr-contrib"><img src="https://img.shields.io/badge/PRs%20Merged-1-8957e5?style=for-the-badge&logo=github" /></a>
 &nbsp;
-<a href="https://github.com/Ethan4582/Ethan4582/blob/main/PR_OPEN.md"><img src="https://img.shields.io/badge/PRs%20Open-2-30363d?style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/Ethan4582/Ethan4582/blob/main/PR_OPEN.md"><img src="https://img.shields.io/badge/PRs%20Open-3-30363d?style=for-the-badge&logo=github" /></a>
 
 </div>
 

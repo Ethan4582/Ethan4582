@@ -8,8 +8,8 @@
     "summary": "Added zero-padding option for short input vectors in FFT vector blocks"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10686": {
-    "hash": "0d9e3828258b20085ae561a8f5b77d95",
-    "summary": "Fix nested widget state management to preserve completion listeners and collection data"
+    "hash": "31f7b0901d17b7e86ad89c936371b163",
+    "summary": "Refactor widget completion listener names to include turtle and block IDs for consistency"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10352": {
     "hash": "bc771b966477f236aa2dfc70c64c3f2c",
@@ -18,5 +18,9 @@
   "https://github.com/zzzzshawn/matrix/pull/9": {
     "hash": "7f3b86fb7e666449fd9eef8b597de7cf",
     "summary": "Added a lightweight, retro-inspired Pong loader featuring smoothly animated paddles and a bouncing ball."
+  },
+  "https://github.com/e2b-dev/E2B/pull/2238": {
+    "hash": "368f7e1d00a4c7c735c5a864a8820802",
+    "summary": "Metrics follow in e2b CLI now checks sandbox state and exits on changes"
   }
 }
