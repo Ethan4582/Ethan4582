@@ -38,15 +38,15 @@
 <a id="pr-contrib"></a>
 <div align="center">
 
-<a href="#pr-contrib"><img src="https://img.shields.io/badge/PRs%20Open-3-1f6feb?style=for-the-badge&logo=github" /></a>
+<a href="#pr-contrib"><img src="https://img.shields.io/badge/PRs%20Merged-1-8957e5?style=for-the-badge&logo=github" /></a>
+&nbsp;
+<a href="https://github.com/Ethan4582/Ethan4582/blob/main/PR_OPEN.md"><img src="https://img.shields.io/badge/PRs%20Open-2-30363d?style=for-the-badge&logo=github" /></a>
 
 </div>
 
 | # | Repo | Description |
 | --- | --- | --- |
-| [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Added zero-padding option for short input vectors in FFT vector blocks |
-| [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Fix overlapping completion listeners and preserve state in nested widget collections |
 | [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | musicblocks | MIDI import now maps programs to correct voices, fixing several instrument inaccuracies |
 
-<p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
+<p align="right"><sub>Showing 1 of 1 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Amerged+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->
