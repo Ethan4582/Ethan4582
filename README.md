@@ -51,15 +51,17 @@
 <a id="pr-open"></a>
 <div align="center">
 
-<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-3-1f6feb?style=for-the-badge&logo=github" /></a>
+<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-5-1f6feb?style=for-the-badge&logo=github" /></a>
 
 </div>
 
 | # | Repo | Description |
 | --- | --- | --- |
+| [#10811](https://github.com/sugarlabs/musicblocks/pull/10811) | musicblocks | Refactor index.html by moving inline scripts to js/utils for better organization and |
+| [#10810](https://github.com/sugarlabs/musicblocks/pull/10810) | musicblocks | Fixes screen sharing and recording issues by reusing display stream and resizing properly |
 | [#2238](https://github.com/e2b-dev/E2B/pull/2238) | E2B | Metrics follow in e2b CLI now checks sandbox state and exits on changes |
 | [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Added zero-padding option for short input vectors in FFT vector blocks |
 | [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Refactor widget completion listener names to include turtle and block IDs for consistency |
 
-<p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
+<p align="right"><sub>Showing 5 of 5 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->

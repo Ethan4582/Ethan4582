@@ -22,5 +22,13 @@
   "https://github.com/e2b-dev/E2B/pull/2238": {
     "hash": "368f7e1d00a4c7c735c5a864a8820802",
     "summary": "Metrics follow in e2b CLI now checks sandbox state and exits on changes"
+  },
+  "https://github.com/sugarlabs/musicblocks/pull/10811": {
+    "hash": "a82f85e43f0ae9222897e80cdf60a968",
+    "summary": "Refactor index.html by moving inline scripts to js/utils for better organization and"
+  },
+  "https://github.com/sugarlabs/musicblocks/pull/10810": {
+    "hash": "7d05af5befaedc7e6abd275d8dbe2178",
+    "summary": "Fixes screen sharing and recording issues by reusing display stream and resizing properly"
   }
 }
