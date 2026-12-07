@@ -24,11 +24,19 @@
     "summary": "Metrics follow in e2b CLI now checks sandbox state and exits on changes"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10811": {
-    "hash": "1a21da918b9a49dbc0d127f1438dfeda",
-    "summary": "Refactor index.html by moving inline scripts to separate files in js/utils directory"
+    "hash": "9d8bb49b75402ba170f44d8fa47d115b",
+    "summary": "Extracted inline scripts from index.html into dedicated files under js/utils directory"
   },
   "https://github.com/sugarlabs/musicblocks/pull/10810": {
     "hash": "bdc485259d318ca6c5f5731d6ca11452",
     "summary": "Improved recording process by reusing display stream and adjusting canvas resizing timing"
+  },
+  "https://github.com/gnuradio/gnuradio/pull/8313": {
+    "hash": "4458b7f9cd4d6a55149fbacd3305512a",
+    "summary": "Change handles missing Graphic Item images by raising FileNotFoundError instead of exiting"
+  },
+  "https://github.com/weave-os/router/pull/2841": {
+    "hash": "d7f24a64d78a3b0585ad3a84fdb61035",
+    "summary": "Reject ambiguous unindexed tool-call deltas to prevent silent merging in translation"
   }
 }
