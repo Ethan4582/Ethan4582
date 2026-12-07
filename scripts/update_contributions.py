@@ -24,7 +24,7 @@ CACHE_FILE = ".github/contrib-cache.json"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
 
 CACHE_VERSION = "v10"  # bump this to regenerate all summaries
-MAX_ITEMS = 8
+MAX_ITEMS = 10
 MAX_CHARS = 95
 
 CONVENTIONAL_PREFIX = re.compile(
