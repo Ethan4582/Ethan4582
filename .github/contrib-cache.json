@@ -36,7 +36,7 @@
     "summary": "Change handles missing Graphic Item images by raising FileNotFoundError instead of exiting"
   },
   "https://github.com/weave-os/router/pull/2841": {
-    "hash": "d7f24a64d78a3b0585ad3a84fdb61035",
-    "summary": "Reject ambiguous unindexed tool-call deltas to prevent silent merging in translation"
+    "hash": "86c9759f6b3499bd542804bd3f170a43",
+    "summary": "Reject ambiguous unindexed tool-call deltas to prevent silent merging in translator"
   }
 }
