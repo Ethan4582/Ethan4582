@@ -59,7 +59,7 @@
 | # | Repo | Description |
 | --- | --- | --- |
 | [#8313](https://github.com/gnuradio/gnuradio/pull/8313) | gnuradio | Change handles missing Graphic Item images by raising FileNotFoundError instead of exiting |
-| [#2841](https://github.com/weave-os/router/pull/2841) | router | Rejects ambiguous unindexed tool-call deltas to prevent silent merging of calls |
+| [#2841](https://github.com/weave-os/router/pull/2841) | router | Reject ambiguous unindexed tool-call deltas instead of merging them in the translator |
 | [#10811](https://github.com/sugarlabs/musicblocks/pull/10811) | musicblocks | Extracted inline scripts from index.html into dedicated files under js/utils directory |
 | [#10810](https://github.com/sugarlabs/musicblocks/pull/10810) | musicblocks | Improved recording process by reusing display stream and adjusting canvas resizing timing |
 | [#2238](https://github.com/e2b-dev/E2B/pull/2238) | E2B | Metrics follow in e2b CLI now checks sandbox state and exits on changes |
