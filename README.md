@@ -38,21 +38,22 @@
 <a id="pr-merged"></a>
 <div align="center">
 
-<a href="#pr-merged"><img src="https://img.shields.io/badge/PRs%20Merged-2-8957e5?style=for-the-badge&logo=github" /></a>
+<a href="#pr-merged"><img src="https://img.shields.io/badge/PRs%20Merged-3-8957e5?style=for-the-badge&logo=github" /></a>
 
 </div>
 
 | # | Repo | Description |
 | --- | --- | --- |
+| [#10810](https://github.com/sugarlabs/musicblocks/pull/10810) | musicblocks | Improved recording process by reusing display stream and adjusting canvas resizing timing |
 | [#10686](https://github.com/sugarlabs/musicblocks/pull/10686) | musicblocks | Refactor widget completion listener names to include turtle and block IDs for consistency |
 | [#10352](https://github.com/sugarlabs/musicblocks/pull/10352) | musicblocks | MIDI import now maps programs to correct voices, fixing several instrument inaccuracies |
 
-<p align="right"><sub>Showing 2 of 2 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Amerged+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
+<p align="right"><sub>Showing 3 of 3 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Amerged+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 
 <a id="pr-open"></a>
 <div align="center">
 
-<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-6-1f6feb?style=for-the-badge&logo=github" /></a>
+<a href="#pr-open"><img src="https://img.shields.io/badge/PRs%20Open-5-1f6feb?style=for-the-badge&logo=github" /></a>
 
 </div>
 
@@ -61,9 +62,8 @@
 | [#8313](https://github.com/gnuradio/gnuradio/pull/8313) | gnuradio | Change handles missing Graphic Item images by raising FileNotFoundError instead of exiting |
 | [#2841](https://github.com/weave-os/router/pull/2841) | router | Reject ambiguous unindexed tool-call deltas instead of merging them in the translator |
 | [#10811](https://github.com/sugarlabs/musicblocks/pull/10811) | musicblocks | Extracted inline scripts from index.html into dedicated files under js/utils directory |
-| [#10810](https://github.com/sugarlabs/musicblocks/pull/10810) | musicblocks | Improved recording process by reusing display stream and adjusting canvas resizing timing |
 | [#2238](https://github.com/e2b-dev/E2B/pull/2238) | E2B | Metrics follow in e2b CLI now checks sandbox state and exits on changes |
 | [#8293](https://github.com/gnuradio/gnuradio/pull/8293) | gnuradio | Added zero-padding option for short input vectors in FFT vector blocks |
 
-<p align="right"><sub>Showing 6 of 6 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
+<p align="right"><sub>Showing 5 of 5 · <a href="https://github.com/search?q=author%3AEthan4582+type%3Apr+is%3Aopen+-user%3AEthan4582&type=pullrequests">More →</a></sub></p>
 <!-- CONTRIB:END -->
