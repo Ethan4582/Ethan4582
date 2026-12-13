@@ -3,7 +3,7 @@
 <h3 align="center">I see a problem, I build it. I see repetition, I automate it.</h3>
 
 <p align="center">
-  <a href="https://www.aash7.xyz/">portfolio</a> •
+  <a href="https://www.aash7.com/">portfolio</a> •
   <a href="https://github.com/Ethan4582">github</a> •
   <a href="mailto:singhashirwad2003@gmail.com">email</a> •
   <a href="https://www.linkedin.com/in/ashirwad08singh/">linkedin</a> •
